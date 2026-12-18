@@ -1,6 +1,3 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-
 import numpy as np
 import matplotlib.pyplot as plt
 
@@ -24,7 +21,7 @@ CAMADAS = [
 ]
 
 SIGMA = 5.670374419e-8  # Constante de Stefan-Boltzmann em W/(m^2*K^4).
-EMISSIVIDADE = 0.30  # Emissividade superficial usada para a troca de calor por radiacao.
+EMISSIVIDADE = 0 # Emissividade superficial usada para a troca de calor por radiacao.
 
 
 # ----------------------------- Convecção ------------------------
@@ -223,7 +220,7 @@ if __name__ == "__main__":
     )
     temperaturas_c = temperaturas - 273.15
     print(f"Temperatura do alvo: {T_ALVO_C:.1f} C")
-    print(f"Potencia estimada (q): {q:.3f} W")
+    print(f"Potencia estimada para os dois aquecedores (q): {q:.3f} W")
     print(f"Densidade de potencia: {fluxo:.1f} W/m^2")
     print(f"h da face superior: {h_topo:.3f} W/(m^2*K)")
     print("\nCoeficientes h das faces laterais:")

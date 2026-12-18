@@ -1,7 +1,4 @@
-# Generated from: Ejetor Ar com as coisas.ipynb
-# Converted at: 2026-11-10T12:08:46.028Z
-# Next step (optional): refactor into modules & generate tests with RunCell
-# Quick start: pip install runcell
+
 
 import numpy as np
 import matplotlib.pyplot as plt
@@ -28,7 +25,7 @@ Vg = 0.79 #N L/s
 consumo = rho_g*Vg/1000
 #===========================================================
 Pg = 0.35e6*1.013     # pressão motriz (Pa) - Pressão até 5 Bar
-Tg = 300       # temperatura Entrada (K) Geralmente é uns 400K
+Tg = 400       # temperatura Entrada (K) Geralmente é uns 400K
 Pe = 35*10**3      # pressão sucção (Pa) - 20KPa
 Te = 400
 eta_p = 0.95
